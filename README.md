@@ -186,7 +186,6 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/main
 ```
 
 ## 4. Build and push the app image
-<img width="1356" height="712" alt="Register-Page" src="https://github.com/user-attachments/assets/707a827e-6a04-4572-9644-faf97eae9ebf" />
 
 ```bash
 cd myapp-php
